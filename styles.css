@@ -1,0 +1,85 @@
+.timeDisplay {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stopwatchDisplay{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+input{
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     width: 150px;
+background-color: rgb(215, 255, 242);
+border: none;
+border-radius: 10px;
+padding: 10px 10px 10px 10px;
+}
+
+.startStopwatchBtn{
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+        font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color: orange;
+    border: none;
+    border-radius: 50%;
+    color: white;
+    width: 100px;
+    height: 100px;
+
+    &:hover{
+            background-color: rgba(255, 166, 0, 0.803);
+    }
+}
+
+.startBtn {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+        font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color: orange;
+    border: none;
+    border-radius: 50%;
+    color: white;
+    width: 100px;
+    height: 100px;
+
+    &:hover{
+            background-color: rgba(255, 166, 0, 0.803);
+    }
+}
+.stopBtn{
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+        font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 0, 0);
+    border: none;
+    border-radius: 50%;
+    color: white;
+    width: 100px;
+    height: 100px;
+
+
+      &:hover{
+            background-color: rgba(255, 0, 0, 0.803);
+    }
+}
+
+.btn-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
